@@ -62,9 +62,9 @@ Here are some assets that could be used for the game :
 
 The following images are AI generated but could be used to create Voxel's assets :
 
-![[BrainStormingImages/General%20-%20Creatures%20-%20Human/_3b6810d8-536d-48aa-9a95-114a37d37d4e.jpg]]
+[[BrainStormingImages/General%20-%20Creatures%20-%20Human/_3b6810d8-536d-48aa-9a95-114a37d37d4e.jpg|alt text]]
 
-![image2](BrainStormingImages/General%20-%20Creatures%20-%20Human/_3e758e42-9e2d-4d10-8888-0eff40d741f2.jpg)
+![image2](_3e758e42-9e2d-4d10-8888-0eff40d741f2)
 
 ![image3](BrainStormingImages/General%20-%20Creatures%20-%20Human/_5aec7bde-6d91-40bf-ab0d-739db1b7a357.jpg)
 
