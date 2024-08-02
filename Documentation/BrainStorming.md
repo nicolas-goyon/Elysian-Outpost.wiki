@@ -58,12 +58,11 @@ Here are some assets that could be used for the game :
 - https://j8chi.itch.io/voxel-rpg-weapons
 - https://fuzzymanstudios.itch.io/voxel-art
 
-
 # Idea 3 - General Asset Ideas
 
-The following images are AI generated but could be used to create Voxel's assets : 
+The following images are AI generated but could be used to create Voxel's assets :
 
-![image1](BrainStormingImages/General%20-%20Creatures%20-%20Human/_3b6810d8-536d-48aa-9a95-114a37d37d4e.jpg)
+![[BrainStormingImages/General%20-%20Creatures%20-%20Human/_3b6810d8-536d-48aa-9a95-114a37d37d4e.jpg]]
 
 ![image2](BrainStormingImages/General%20-%20Creatures%20-%20Human/_3e758e42-9e2d-4d10-8888-0eff40d741f2.jpg)
 

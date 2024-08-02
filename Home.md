@@ -2,6 +2,6 @@ Welcome to the Elysian-Outpost wiki!
 
 # [Brainstormin](BrainStorming)
 
-# [Description](Documentation/Description.md)
+# [Description](Description)
 
-# [Project management](Documentation/Project%20management.md)
+# [Project management](Project%20management)
