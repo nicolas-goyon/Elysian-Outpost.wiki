@@ -1,62 +1,63 @@
 
-
-
 # Idea 1 - Viking theme
 
-One way to change the way the game is, could reside that the game is in the game viking theme and mythology. 
+One way to change the way the game is, could reside that the game is in the game viking theme and mythology.
 
-Here are some example : 
+Here are some example :
+
 1. Dragons: Norse dragons, unlike their Western counterparts, were often depicted as serpentine and did not always breathe fire. They were associated with wisdom and the natural world. The most famous Norse dragon is probably Fafnir from the Volsunga Saga.
-    
+
 2. Jormungandr: Also known as the Midgard Serpent, Jormungandr is a sea serpent, the middle child of the giantess Angrboða and the god Loki. It is said to be so large that it encircles the world, biting its own tail.
-    
+
 3. Fenrir: A monstrous wolf in Norse mythology, Fenrir is the son of Loki and Angrboða. He is bound by the gods but is prophesied to break free at Ragnarok, the end of the world, and devour the god Odin.
-    
+
 4. Trolls: Trolls are typically depicted as ugly, slow-witted, and dangerous creatures that dwell in isolated rocks, mountains, or caves. They are often associated with causing mischief and misfortune.
-    
+
 5. Frost Giants: Also known as Jotuns, they are a race of giants who dwell in Jotunheim, one of the Nine Realms. They are often enemies of the gods, but some are also wise and benevolent.
-    
+
 6. Valkyries: While not exactly creatures, Valkyries are supernatural female figures who decide who lives and dies in battle. They bring the souls of the bravest warriors to Valhalla, the hall of the slain, ruled over by the god Odin.
-    
+
 7. Nidhogg: A dragon/serpent who gnaws at a root of the world tree, Yggdrasil. Nidhogg is a malevolent force associated with death and decay.
-    
+
 8. Draugr: Draugr are undead beings who inhabit their graves and often guard treasure. They are strong and difficult to kill, with various supernatural abilities.
-    
+
 9. Einherjar: The Einherjar are the spirits of brave warriors who have died in battle and been brought to Valhalla by the Valkyries. They spend their days fighting each other for sport and their nights feasting.
-    
+
 10. Hel: Hel is both the name of the Norse underworld and the goddess who rules over it. Half her body is said to be healthy and alive, while the other half is decayed and dead.
 
-Here are some content ideas based on an AI : 
+Here are some content ideas based on an AI :
+
 - Friendly Creatures:
-	- Horses, cattle, sheep, goats, and other domesticated animals
-	- Mythical creatures like friendly dwarves, elves, or helpful spirits
+  - Horses, cattle, sheep, goats, and other domesticated animals
+  - Mythical creatures like friendly dwarves, elves, or helpful spirits
 - Enemies:
-	- Wild animals such as wolves, bears, and boars
-	- Mythical enemies like trolls, frost giants, and undead draugr
+  - Wild animals such as wolves, bears, and boars
+  - Mythical enemies like trolls, frost giants, and undead draugr
 - Citizen Appearance:
-	- Viking-inspired clothing, armor, and accessories
-	- Varied appearances reflecting different roles within the settlement (e.g., warriors, farmers, craftsmen)
+  - Viking-inspired clothing, armor, and accessories
+  - Varied appearances reflecting different roles within the settlement (e.g., warriors, farmers, craftsmen)
 - Special Viking-themed Additions:
-	- Longships for exploration and trade
-	- Runestones and other mystical artifacts
-	- Mead halls and other unique Viking buildings
-	- Seasonal events based on Viking traditions and celebrations
+  - Longships for exploration and trade
+  - Runestones and other mystical artifacts
+  - Mead halls and other unique Viking buildings
+  - Seasonal events based on Viking traditions and celebrations
 
-# Idea 2 - Assets 
+# Idea 2 - Assets
 
-Here are some assets that could be used for the game : 
-- https://assetstore.unity.com/packages/3d/vegetation/trees/free-low-poly-boxy-stylized-trees-0-67258
-- https://assetstore.unity.com/packages/3d/vegetation/trees/low-poly-boxy-stylized-trees-1-69027
-- https://mangovoxel.itch.io/voxelfoliage
-- https://bencusb.itch.io/tree-bush-pack
-- https://vediagames.itch.io/nature-fantasy-voxel-pack
-- https://vediagames.itch.io/weapons-tools-fantasy-voxel-pack
-- https://aliendev.itch.io/ghost-voxel-model
-- https://terrorbytez91.itch.io/voxel-asset-pack
-- https://starvingfoxstudio.itch.io/voxel-simple-nature
-- https://xeeh.itch.io/cemetery-set
-- https://j8chi.itch.io/voxel-rpg-weapons
-- https://fuzzymanstudios.itch.io/voxel-art
+Here are some assets that could be used for the game :
+
+- <https://assetstore.unity.com/packages/3d/vegetation/trees/free-low-poly-boxy-stylized-trees-0-67258>
+- <https://assetstore.unity.com/packages/3d/vegetation/trees/low-poly-boxy-stylized-trees-1-69027>
+- <https://mangovoxel.itch.io/voxelfoliage>
+- <https://bencusb.itch.io/tree-bush-pack>
+- <https://vediagames.itch.io/nature-fantasy-voxel-pack>
+- <https://vediagames.itch.io/weapons-tools-fantasy-voxel-pack>
+- <https://aliendev.itch.io/ghost-voxel-model>
+- <https://terrorbytez91.itch.io/voxel-asset-pack>
+- <https://starvingfoxstudio.itch.io/voxel-simple-nature>
+- <https://xeeh.itch.io/cemetery-set>
+- <https://j8chi.itch.io/voxel-rpg-weapons>
+- <https://fuzzymanstudios.itch.io/voxel-art>
 
 # Idea 3 - General Asset Ideas
 
@@ -79,8 +80,7 @@ The following images are AI generated but could be used to create Voxel's assets
 ![_e50356d8-6b8f-44d0-abb8-a8b7d3d668de](https://github.com/user-attachments/assets/fe7f7760-841e-4f01-a8f3-28f99e4be544)
 ![_eb1d0ef3-cfe6-45cb-9f71-9ca1d5f593ce](https://github.com/user-attachments/assets/2455307e-1e46-4edf-9251-171942804052)
 
-
-# Idea 4 - Houses builds ideas 
+# Idea 4 - Houses builds ideas
 
 ![_4a5d0640-372d-4bbe-aa83-ab95b8cd1192](https://github.com/user-attachments/assets/8582501f-b7ee-4df7-aff9-24bd6ec92cc5)
 ![_6a9e0d02-0b54-48ce-9303-d840fc7c7b2b](https://github.com/user-attachments/assets/88bbf1e6-81cc-4918-8f5a-d1e382b5f350)
@@ -107,17 +107,14 @@ The following images are AI generated but could be used to create Voxel's assets
 ![_ea036acc-1045-49ea-8118-fb3542ff21c4](https://github.com/user-attachments/assets/beff9138-9bd3-4e58-9b12-f18653a45ccf)
 ![_eb105eea-367b-41a0-af96-1eb465e215a0](https://github.com/user-attachments/assets/1f37a9d2-e83c-4aad-bad4-a8e7333d9ab3)
 
+# Idea 5 - Houses builds ideas from minecraft
 
-# Idea 5 - Houses builds ideas from minecraft 
+- <https://www.pinterest.com/pin/28569778879714214/>
+- <https://www.pinterest.com/pin/11540542791545883/>
+- <https://www.pinterest.com/pin/586453182755047632/>
+- <https://www.pinterest.com/pin/60446819991516581/>
+- <https://www.pinterest.com/pin/1149192029910135947/>
+- <https://www.pinterest.com/pin/461267186852002167/>
+- <https://www.pinterest.com/pin/1196337400041309/>
 
-- https://www.pinterest.com/pin/28569778879714214/
-- https://www.pinterest.com/pin/11540542791545883/
-- https://www.pinterest.com/pin/586453182755047632/
-- https://www.pinterest.com/pin/60446819991516581/
-- https://www.pinterest.com/pin/1149192029910135947/
-- https://www.pinterest.com/pin/461267186852002167/
-- https://www.pinterest.com/pin/1196337400041309/
-
-
-
-# Idea 6 - 
+# Idea 6 -
