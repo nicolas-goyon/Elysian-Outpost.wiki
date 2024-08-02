@@ -1,6 +1,6 @@
 Welcome to the Elysian-Outpost wiki!
 
-# [Brainstormin](Documentation/BrainStorming)
+# [Brainstormin](BrainStorming)
 
 # [Description](Documentation/Description.md)
 
