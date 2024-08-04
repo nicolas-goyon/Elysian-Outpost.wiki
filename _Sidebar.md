@@ -6,4 +6,4 @@
 
 ## [Brainstorming](BrainStorming)
 
-## [Collaboration rules](CollaborationRules)
+## [How to collaborate](How%20to%20collaborate)
