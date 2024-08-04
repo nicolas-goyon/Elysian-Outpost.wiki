@@ -4,7 +4,7 @@ Before you start, is necessary that you learn some of the rules for a better und
 
 ## PR reviews approach
 
-All changes will be reviewed for merge by creating pull requests into the project, we don't have yet a PR template, but suggestions are welcome, these PR reviews will be targeting to merge the main branches. For now, the general rule is that it should be reviewed by at least one collaborator to be approved, these rules can be more strict or more specific the more the project grows and also the collaborators in it. this is explained on the next section.
+All changes will be reviewed for merge by creating pull requests into the project, we don't have yet a PR template, but suggestions are welcome, these PR reviews will be targeting to merge the main branches. For now, the general rule is that it should be reviewed by at least one collaborator to be approved, these rules can be more strict or more specific the more the project grows and also the collaborators in it. For the branch and commit conventions, that is explained on the next section.
 
 ## Committing changes
 
