@@ -2,6 +2,10 @@
 
 Before you start, is necessary that you learn some of the rules for a better understanding of the project and to keep it structured, so that everyone can understand it with ease at any moment in time.
 
+## PR reviews only
+
+All changes will be reviewed for merge by creating pull requests into the project, we don't have yet a PR template, but suggestions are welcome, these PR reviews will be targeting to merge the main branches. For now, the general rule is that it should be reviewed by at least one collaborator to be approved, these rules can be more strict or more specific the more the project grows and also the collaborators in it. this is explained on the next section.
+
 ## Committing changes
 
 For this project, there's some rules to follow, specifically with the branches, in this case, will be using a branching strategy, commonly known as a `Git Flow`. You can learn more about in detail [here](https://www.gitkraken.com/learn/git/git-flow) and [here](https://dev.to/couchcamote/git-branching-name-convention-cch). 
