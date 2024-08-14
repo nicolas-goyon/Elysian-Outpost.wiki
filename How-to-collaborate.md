@@ -32,3 +32,6 @@ All branches that bring new additions or changes into the project, will be focus
 
 ## Conventional commits
 For every commit that you push, please make sure that it follows the rules for `conventional commits`, which makes them more readable and easy to understand more about the `what has been done`. This cause is common to find commits more into the `how has been done` approach, you can find more about these rules [here](https://www.conventionalcommits.org/en/v1.0.0/)
+
+## Testing branches
+For any tests or proof of concepts (POC), it is necessary to create a branch prefixed with `poc\...`. These branches should not be merged into anything related to the main branch. They are solely for creating tests and should be considered as containing dirty code.
